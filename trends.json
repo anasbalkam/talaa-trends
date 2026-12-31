@@ -1,0 +1,30 @@
+{
+  "checked": "2026-12-31",
+  "trends": [
+    { "id": "hush", "title": "هش كوفي هاوس", "line": "قهوتك من إيد وحش", "badge": "جديد", "image": "coffee", "until": "2027-01-31",
+      "about": "بتقرع الجرس، وبتطلع إيد وحش من الحيط وبتعطيك قهوتك. فاتح كل يوم من 9 الصبح لـ 2 بالليل.",
+      "link": { "label": "افتحه عالخريطة", "url": "https://www.google.com/maps/search/?api=1&query=Hush+Coffee+House+Amman+Jordan" } },
+    { "id": "arab-theatre", "title": "مهرجان المسرح العربي", "line": "مسرحيات من كل الوطن العربي", "badge": "10 لـ 16 كانون الثاني", "image": "theatre", "until": "2027-01-16",
+      "about": "الدورة 17 من المهرجان، وهالمرة بعمّان. القاعات وسعر الدخول لسا ما لقيناهم، فاتأكد قبل ما تطلع.",
+      "link": { "label": "اقرا عن المهرجان", "url": "https://sharjah24.ae/ar/Articles/2026/12/23/KMR24" } },
+    { "id": "potafel", "title": "بطاطا بلجيكية", "line": "بوتافل · شارع الرينبو", "badge": "من دينار", "image": "fries", "until": "2027-01-31",
+      "about": "محل جديد للبطاطا والوافل البلجيكي. من الإثنين للأربعاء 3 لـ 10 المسا، الخميس والسبت 3 لـ 12، والجمعة 4 لـ 12. الأحد مسكّر.",
+      "link": { "label": "اقرا عنه", "url": "https://www.thisisamman.com/ar/17757/" } },
+    { "id": "waad-dabke", "title": "على هذه الأرض", "line": "دبكة ومسرح لفرقة وعد", "badge": "السبت 9 كانون الثاني", "image": "music", "until": "2027-01-09",
+      "about": "الساعة 5:30 المسا بمسرح أكاديمية عمّان. التذاكر من 10 دنانير.",
+      "link": { "label": "التفاصيل والتذاكر", "url": "https://allevents.in/amman/on-this-land-waad-folk-arts-troupe-in-amman-jordan/2600031373955622" } },
+    { "id": "hot-chocolate", "title": "شوكولاتة سخنة", "line": "مع مارشميلو محمّص بفور وينترز", "badge": "موسم الشتا", "image": "hotchocolate", "until": "2027-02-28", "placeId": "four-winters" },
+    { "id": "naqsh", "title": "وللغد ذاكرة", "line": "معرض تطريز بدارة الفنون", "badge": "لحد 15 نيسان", "image": "museum", "until": "2027-04-15", "placeId": "darat-al-funun" }
+  ],
+  "films": [
+    { "id": "boomah", "title": "بومة", "kind": "فيلم أردني · جريمة", "age": 18, "minutes": 120, "color": "#17121f", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006589" },
+    { "id": "avengers-doomsday", "title": "Avengers: Doomsday", "kind": "أكشن", "minutes": 151, "color": "#1d5a4c", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006510" },
+    { "id": "dune-3", "title": "Dune: Part Three", "kind": "خيال علمي", "minutes": 145, "color": "#a84c17", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006524" },
+    { "id": "jumanji", "title": "Jumanji: Open World", "kind": "مغامرة وضحك", "minutes": 126, "color": "#2f6b2a", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006525" },
+    { "id": "hadoota", "title": "حدوتة", "kind": "أحمد حلمي", "minutes": 120, "color": "#7a2a6b", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006519" },
+    { "id": "angry-birds-3", "title": "The Angry Birds Movie 3", "kind": "كرتون · للعيلة", "minutes": 98, "color": "#b02222", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas", "grand-city-mall"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006598" },
+    { "id": "pendulum", "title": "Pendulum", "kind": "تشويق", "age": 18, "minutes": 109, "color": "#3a3564", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006601" },
+    { "id": "chickenhare-2", "title": "Chickenhare 2", "kind": "كرتون · للعيلة", "minutes": 88, "color": "#80520f", "until": "2027-01-06", "cinemas": ["prime-abdali", "prime-baraka", "taj-cinemas"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006602" },
+    { "id": "king", "title": "King", "kind": "هندي · أكشن", "minutes": 197, "color": "#6b1c1c", "until": "2027-01-06", "cinemas": ["prime-baraka"], "url": "https://www.prime.jo/Browsing/Movies/Details/h-HO00006599" }
+  ]
+}
